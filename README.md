@@ -29,7 +29,7 @@ Include the description as well of your target demographics as the user of your 
 The description is then followed by the class diagram, depicting clearly what was described.
 --------------------------------------------------------------------------
 
-Goals: our goals in making this project include gaining experience in oop, gaining experience in coding with a team, Know how to ideate a system, create a game based on the transformers franchise, and create a system that follows the 4 pillars of oop that can be expanded with new features over time. 
+Goals: The goal of the Transformers Faction Simulator is to develop an interactive and entertaining turn-based simulation game that allows the player to create, customize, and manage their own Transformers from different factions. The application targets to give an engaging battle experience through customizable character attributes, which will provide the player the freedom to customize the Transformer in their style, faction selection, providing the player to choose their role in the Transformers world, the faction also comes with specific abilities unique only to that faction, and lastly it wouldn't be a battle experience without combat mechanics. The application will do all of this and at the same time demonstrate the application of Object Oriented Programming
 
 --------------------------------------------------------------------------
 #Describe the long term outcomes of your project followed by a couple of objectives to meet the goals stated in this paragraph
