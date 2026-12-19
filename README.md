@@ -11,7 +11,9 @@
 
 #Date (Proposal Date): 11/16/26
 
+
 #Project Description:
+
 The Transformer Factions Simulator is a turn-based simulation game where players can create, customize, and play as a Transformer from different factions. Players can choose among various factions including the Autobots, the Decepticons, Dinobots, Maximals, Predacons, Terrorcons, and Mercenaries. 
 
 Each Transformer has their own unique attributes, including name, height, speed, attack, defense, health, honor level, willpower, alt mode(s), weapon(s), victories, defeats, and overall status. These attributes will determine the respective Transformer's performance during battles based on their strength and weaknesses.
@@ -28,8 +30,10 @@ The expected output of this application includes the customized Transformer, the
 
 This simulator also aims to demonstrate Object-Oriented Programming (OOP) concepts, specifically inheritance, encapsulation, polymorphism, and method overriding. The parent class Transformer will contain common attributes and methods shared across all Transformers. Each individual faction class will inherit from this parent class and implement its own unique abilities and characteristics.
 
+
 Purpose and Need for application:
 
+This application is intended to provide an interactive way for users to explore Transformer factions and experience turn-based battles. Instead of simply reading about different Transformers and their abilities only, users can also create their oen characters, customize their attributes, and observe how different characterisitics affect battle outcomes.
 
 
 #NOTE: This is an unofficial website created purely for recreational and educational purposes. Transformers, its factions, and all related character and lore names are trademarks of Hasbro and Takara Tomy.
