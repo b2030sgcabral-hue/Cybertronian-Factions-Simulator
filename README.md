@@ -12,7 +12,6 @@ Group Members: Sid Cabral, Seth Cruz, Nathan David
 Date (Proposal Date): 11/16/26
 
 
-
 # Project Description:
 
 The Transformer Factions Simulator is a turn-based simulation game where players can create, customize, and play as a Transformer from different factions. Players can choose among various factions including the Autobots, the Decepticons, Dinobots, Maximals, Predacons, Terrorcons, and Mercenaries. 
@@ -47,14 +46,18 @@ The description is then followed by the class diagram, depicting clearly what wa
 --------------------------------------------------------------------------
 
 # Goals
+
 The goal of the Transformers Faction Simulator is to develop an interactive and entertaining turn-based simulation game that allows the player to create, customize, and manage their own Transformers from different factions. 
+
 The application aims to give an engaging battle experience through customizable character attributes, which will provide the player the freedom to customize the Transformer in their style, faction selection, providing the player to choose their role in the Transformers world, the faction also comes with specific abilities unique only to that faction, and lastly it wouldn't be a battle experience without combat mechanics. 
+
 Through its character customization and combat mechanics, the application aims to provide an enjoyable simulation experience while demonstrating the practical application of Object-Oriented Programming concepts.
 
 --------------------------------------------------------------------------
 #Describe the long term outcomes of your project followed by a couple of objectives to meet the goals stated in this paragraph
 --------------------------------------------------------------------------
 # Objectives
+
 Objective 1: Create a character customization system that enables players/users to make their own Transformer, assign their attributes, select their factions, and configure their alternate modes and weapons
 
 
