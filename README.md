@@ -54,7 +54,7 @@ The application aims to give an engaging battle experience through customizable 
 Through its character customization and combat mechanics, the application aims to provide an enjoyable simulation experience while demonstrating the practical application of Object-Oriented Programming concepts.
 
 --------------------------------------------------------------------------
-#Describe the long term outcomes of your project followed by a couple of objectives to meet the goals stated in this paragraph
+Describe the long term outcomes of your project followed by a couple of objectives to meet the goals stated in this paragraph
 --------------------------------------------------------------------------
 # Objectives
 
