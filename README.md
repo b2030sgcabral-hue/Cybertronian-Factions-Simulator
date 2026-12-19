@@ -35,9 +35,10 @@ Goals: The goal of the Transformers Faction Simulator is to develop an interacti
 #Describe the long term outcomes of your project followed by a couple of objectives to meet the goals stated in this paragraph
 --------------------------------------------------------------------------
 
-Objective 1: learn how to code independently and while working with a team
+Objective 1: Create a character customization system that enables players/users to make their own Transformer, assign their attributes, select their factions, and configure their alternate modes and weapons
 
-Objective 2: Make a system that follows the 4 pillars of oop specifically inheritance, encapsulation,and polymorphism
 
-Objective 3: make our project entertaining while following the key features of the transformers franchise
+Objective 2: Implement a turn-based battle system that allows the Transformers to attack, defend, and use their unique abilities based on their customized attributes and faction characteristics 
 
+
+Objective 3: Make a character statistics and progression system that will track the Transformer's victories, defeat, health, and battle status
