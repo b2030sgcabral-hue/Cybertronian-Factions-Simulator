@@ -40,18 +40,21 @@ This application is intended to provide an interactive way for users to explore 
 #NOTE: This is an unofficial website created purely for recreational and educational purposes. Transformers, its factions, and all related character and lore names are trademarks of Hasbro and Takara Tomy.
 
 --------------------------------------------------------------------------
-#A brief summary of the project description and the need for it.
+A brief summary of the project description and the need for it.
 Describes system components, features, and expected outputs clearly and logically. NOTE: Clearly described the elements(classes), their attributes and methods and how they will interact with each other.
 Include the description as well of your target demographics as the user of your application. 
 The description is then followed by the class diagram, depicting clearly what was described.
 --------------------------------------------------------------------------
 
-Goals: The goal of the Transformers Faction Simulator is to develop an interactive and entertaining turn-based simulation game that allows the player to create, customize, and manage their own Transformers from different factions. The application targets to give an engaging battle experience through customizable character attributes, which will provide the player the freedom to customize the Transformer in their style, faction selection, providing the player to choose their role in the Transformers world, the faction also comes with specific abilities unique only to that faction, and lastly it wouldn't be a battle experience without combat mechanics. The application will do all of this and at the same time demonstrate the application of Object Oriented Programming
+# Goals
+The goal of the Transformers Faction Simulator is to develop an interactive and entertaining turn-based simulation game that allows the player to create, customize, and manage their own Transformers from different factions. 
+The application aims to give an engaging battle experience through customizable character attributes, which will provide the player the freedom to customize the Transformer in their style, faction selection, providing the player to choose their role in the Transformers world, the faction also comes with specific abilities unique only to that faction, and lastly it wouldn't be a battle experience without combat mechanics. 
+Through its character customization and combat mechanics, the application aims to provide an enjoyable simulation experience while demonstrating the practical application of Object-Oriented Programming concepts.
 
 --------------------------------------------------------------------------
 #Describe the long term outcomes of your project followed by a couple of objectives to meet the goals stated in this paragraph
 --------------------------------------------------------------------------
-
+# Objectives
 Objective 1: Create a character customization system that enables players/users to make their own Transformer, assign their attributes, select their factions, and configure their alternate modes and weapons
 
 
