@@ -1,19 +1,19 @@
 # Transformer Factions Simulator
 
 
-#Project Title 
+Project Title 
 
-#Name of the Application	: Transformer Factions Simulator
+Name of the Application	: Transformer Factions Simulator
 
-#Section: Magnesium
+Section: Magnesium
 
-#Group Members: Sid Cabral, Seth Cruz, Nathan David
+Group Members: Sid Cabral, Seth Cruz, Nathan David
 
-#Date (Proposal Date): 11/16/26
+Date (Proposal Date): 11/16/26
 
 
 
-#Project Description:
+# Project Description:
 
 The Transformer Factions Simulator is a turn-based simulation game where players can create, customize, and play as a Transformer from different factions. Players can choose among various factions including the Autobots, the Decepticons, Dinobots, Maximals, Predacons, Terrorcons, and Mercenaries. 
 
@@ -32,7 +32,7 @@ The expected output of this application includes the customized Transformer, the
 This simulator also aims to demonstrate Object-Oriented Programming (OOP) concepts, specifically inheritance, encapsulation, polymorphism, and method overriding. The parent class Transformer will contain common attributes and methods shared across all Transformers. Each individual faction class will inherit from this parent class and implement its own unique abilities and characteristics.
 
 
-Purpose and Need for application:
+# Purpose and Need for application:
 
 This application is intended to provide an interactive way for users to explore Transformer factions and experience turn-based battles. Instead of simply reading about different Transformers and their abilities only, users can also create their oen characters, customize their attributes, and observe how different characterisitics affect battle outcomes.
 
