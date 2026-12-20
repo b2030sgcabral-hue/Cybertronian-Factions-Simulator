@@ -67,4 +67,4 @@ Objective 1: Create a character customization system that enables players/users 
 Objective 2: Implement a turn-based battle system that allows the Transformers to attack, defend, and use their unique abilities based on their customized attributes and faction characteristics 
 
 
-Objective 3: Make a character statistics and progression system that will track the Transformer's victories, defeat, health, and battle status
+Objective 3: Make a character statistics and record-keeping system that will track the Transformer's victories, defeat, health, and battle status
